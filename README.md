@@ -1,6 +1,6 @@
 # Hi, I'm Ruowen.
 
-I work at the intersection of **strategy, operations, and technology**.
+I work at the intersection of **strategy, design, operations, and technology**.
 
 I enjoy the part of a project where the problem is still messy: understanding what people need, finding the right questions, making trade-offs explicit, and turning an idea into something practical. Depending on the challenge, that might mean a decision framework, a better workflow, a prototype, or a working digital tool.
 
